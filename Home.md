@@ -1,8 +1,10 @@
 nc小工具的介绍。
 支持windows7及以上的操作系统，可打包成exe。
 首先运行服务端nc_server监听客户端的连接请求。
-
-在需要反弹cmd的主机上运行nc_client连接服务端接收并执行来自服务端的命令。
-
-
-运行服务端和客户端后，成功连接后就可以为所欲为了，嘻嘻嘻
+![运行服务端](https://github.com/too-young001/images/blob/master/1.png?raw=true)
+然后在需要反弹cmd的主机上运行nc_client连接服务端接收并执行来自服务端的命令。
+![运行客户端](https://github.com/too-young001/images/blob/master/2.png?raw=true)
+运行服务端和客户端后，成功连接上客户端就可以为所欲为了，嘻嘻嘻
+![成功连接](https://github.com/too-young001/images/blob/master/3.png?raw=true)
+执行命令可以看到成功执行
+![服务端接收到客户端执行命令的参数返回](https://github.com/too-young001/images/blob/master/4.png?raw=true)
